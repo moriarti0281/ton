@@ -1,3 +1,5 @@
+cmake_minimum_required(VERSION 3.5 FATAL_ERROR)
+
 #SOURCE SETS
 set(TDTL_SOURCE
   td/tl/tl_config.cpp

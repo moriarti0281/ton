@@ -1,3 +1,5 @@
+cmake_minimum_required(VERSION 3.5 FATAL_ERROR)
+
 set(KEYS_SOURCE
   keys.cpp
   encryptor.cpp

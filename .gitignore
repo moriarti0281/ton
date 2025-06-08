@@ -11,7 +11,6 @@ crypto/smartcont/auto/
 test/regression-tests.cache/
 *.swp
 **/*build*/
-.cache
 .idea
 .vscode
 .DS_Store
